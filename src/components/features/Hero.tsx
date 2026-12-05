@@ -37,9 +37,9 @@ export default function Hero() {
           <span className="h-px w-12 bg-gradient-to-l from-transparent to-blue-300" />
         </div>
         <p className="text-base md:text-lg text-slate-500 max-w-2xl md:max-w-3xl lg:max-w-4xl mx-auto leading-relaxed mb-8 lg:whitespace-nowrap">
-          アプリケーションを通じてユーザーに価値を提供することを目標に活動しています。
+          ソフトウェアを通じてユーザーに価値を提供することを目標に活動しています。
           <br />
-          生成AIを活用した作業の効率化や深層学習に特に興味があります。
+          生成AIを活用した作業の効率化や深層学習の数理に特に興味があります。
         </p>
 
         {/* ボタンのロジックはContextから */}

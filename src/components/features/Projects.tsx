@@ -69,6 +69,20 @@ const projects = [
       image: '/images/KBlogo.svg',
       URL: 'https://keibee.jp',
     },
+    {
+      title: '総合型求人プラットフォーム【アイルビー】',
+      description: '企業と求職者のマッチングを行うプラットフォームを作成。CPOとしてビジネス設計から開発全体のPMを担当。',
+      tech: ['Next.js', 'Go', 'AWS', 'Terraform'],
+      image: '/images/illbee-logo.png',
+      URL: 'https://illbee.jp',
+    },
+    {
+      title: 'インターン特化求人プラットフォーム【ワクチカ】',
+      description: 'インターン生を募集したい企業と求職者のマッチングを行うプラットフォームを作成。',
+      tech: ['Next.js', 'Go', 'AWS', 'Terraform'],
+      image: '/images/illbee-logo.png',
+      URL: 'https://wakchika.jp',
+    },
 ];
 
 export default function Projects() {
