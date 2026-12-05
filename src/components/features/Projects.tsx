@@ -53,7 +53,7 @@ const projects = [
     title: 'NNN株式会社HP',
     description: '自社HPをコーディングに移行。Next.jsでサイトを構築し、Lighthouseの点数向上に繋がった。',
     tech: ['Next.js', 'Vercel'],
-    image: '/images/NNN_HP.png',
+    image: '/images/NNN_hp.png',
     URL: 'https://www.threen.jp'
   },
   {
@@ -80,7 +80,7 @@ const projects = [
       title: 'インターン特化求人プラットフォーム【ワクチカ】',
       description: 'インターン生を募集したい企業と求職者のマッチングを行うプラットフォームを作成。',
       tech: ['Next.js', 'Go', 'AWS', 'Terraform'],
-      image: '/images/illbee-logo.png',
+      image: '/images/wakuchika.png',
       URL: 'https://wakchika.jp',
     },
 ];
