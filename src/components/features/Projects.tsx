@@ -53,7 +53,7 @@ const projects = [
     title: 'NNN株式会社HP',
     description: '自社HPをコーディングに移行。Next.jsでサイトを構築し、Lighthouseの点数向上に繋がった。',
     tech: ['Next.js', 'Vercel'],
-    image: '/images/nnn_hp.png',
+    image: '/images/NNN_HP.png',
     URL: 'https://www.threen.jp'
   },
   {
